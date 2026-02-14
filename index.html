@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Für Saskia</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Georgia, serif;
+            background: linear-gradient(135deg, #ffd6a5, #fff1c1);
+            overflow: hidden;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #4a3b1c;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 40px 50px;
+            max-width: 650px;
+            border-radius: 16px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            z-index: 2;
+            animation: fadeIn 2s ease;
+        }
+
+        h1 {
+            margin-bottom: 25px;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.7;
+            margin-bottom: 22px;
+        }
+
+        .signature {
+            margin-top: 35px;
+            font-style: italic;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Herzen */
+        .heart {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: #e63946;
+            transform: rotate(45deg);
+            animation: float 10s linear infinite;
+            opacity: 0.8;
+        }
+
+        .heart::before,
+        .heart::after {
+            content: "";
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: #e63946;
+            border-radius: 50%;
+        }
+
+        .heart::before {
+            top: -10px;
+            left: 0;
+        }
+
+        .heart::after {
+            left: -10px;
+            top: 0;
+        }
+
+        @keyframes float {
+            from {
+                transform: translateY(100vh) rotate(45deg);
+            }
+            to {
+                transform: translateY(-10vh) rotate(45deg);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Für Saskia</h1>
+
+        <p>
+            Manchmal braucht es einfach ein bisschen Geduld,<br>
+            auch wenn man sich lieber sofort sehen wuerde.<br>
+            Ich hoffe, die Kruecken sind bald Geschichte<br>
+            und alles fuehlt sich wieder leichter an.
+        </p>
+
+        <p>
+            Vielleicht ist es dann endlich so weit,<br>
+            ohne Umwege, ohne Verschieben.<br>
+            Einfach ein Treffen,<br>
+            auf das man sich schon eine ganze Weile freut.
+        </p>
+
+        <div class="signature">
+            – T
+        </div>
+    </div>
+
+    <!-- Rote Herzen -->
+    <div class="heart" style="left: 10%; animation-delay: 0s;"></div>
+    <div class="heart" style="left: 25%; animation-delay: 2s;"></div>
+    <div class="heart" style="left: 40%; animation-delay: 4s;"></div>
+    <div class="heart" style="left: 60%; animation-delay: 1s;"></div>
+    <div class="heart" style="left: 75%; animation-delay: 3s;"></div>
+    <div class="heart" style="left: 90%; animation-delay: 5s;"></div>
+
+</body>
+</html>
